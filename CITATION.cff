@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated manuscript (below) and this software deposit."
+title: "EXPOSIM/SSc plasma proteomics and cytokine pipeline"
+abstract: >-
+  Analysis code for the EXPOSIM/EXIMIOUS study of occupational crystalline-silica
+  and organic-solvent exposure as a source of candidate plasma mediators of
+  systemic sclerosis: limma differential abundance, three-axis mediator
+  categorization, candidate set assembly, pathway shift matrix and ORA, STRING
+  networks, an Olink cytokine arm, and an exploratory multivariate ML step.
+type: software
+authors:
+  - given-names: Alexander
+    family-names: "TODO - surname"
+    affiliation: "KU Leuven"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"  # TODO
+  - given-names: Peter
+    family-names: Hoet
+    affiliation: "KU Leuven"
+    # role: promotor
+  - given-names: Manosij
+    family-names: Ghosh
+    affiliation: "KU Leuven"
+    # role: co-promotor
+keywords:
+  - systemic sclerosis
+  - occupational exposure
+  - crystalline silica
+  - plasma proteomics
+  - adverse outcome pathway
+  - DIA mass spectrometry
+  - Olink
+license: MIT
+# version: "1.0.0"          # TODO on release
+# doi: "10.5281/zenodo..."  # TODO: Zenodo DOI after deposit
+# repository-code: "https://github.com/.../exposim-ssc-proteomics"  # TODO
+preferred-citation:
+  type: article
+  title: "TODO - manuscript title"
+  authors:
+    - given-names: Alexander
+      family-names: "TODO - surname"
+  # journal: "Environment International"   # intended target
+  year: 2026

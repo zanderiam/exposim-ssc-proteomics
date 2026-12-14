@@ -1,0 +1,12 @@
+# outputs
+results/
+# inputs (human study data - do not commit)
+data/*
+!data/README.md
+# R session cruft
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+# STRING cache
+string_db_cache/

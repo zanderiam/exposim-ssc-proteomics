@@ -14,7 +14,7 @@ authors:
     affiliation: "KU Leuven"
     # orcid: "https://orcid.org/0000-0000-0000-0000"  # TODO
   - given-names: Peter
-    family-names: Hoet
+    family-names: H.M. Hoet
     affiliation: "KU Leuven"
     # role: promotor
   - given-names: Manosij
@@ -32,7 +32,7 @@ keywords:
 license: MIT
 # version: "1.0.0"          # TODO on release
 # doi: "10.5281/zenodo..."  # TODO: Zenodo DOI after deposit
-# repository-code: "https://github.com/.../exposim-ssc-proteomics"  # TODO
+# repository-code: "https://github.com/zanderiam/exposim-ssc-proteomics"  # TODO
 preferred-citation:
   type: article
   title: "TODO - manuscript title"
